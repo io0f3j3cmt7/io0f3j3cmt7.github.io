@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栖凤阁论坛_全国信息发布_栖凤阁论坛信息平台</title>
+<meta name="description" content="栖凤阁论坛是全国信息交流平台，提供行业资讯、供求信息、生活服务与经验分享，实时汇聚各地商户与用户动态，发布查询便捷高效。">
+<meta name="keywords" content="栖凤阁论坛,全国信息,信息发布,行业资讯,供求信息,生活服务">
+<meta property="og:title" content="栖凤阁论坛(全国信息)">
+<meta property="og:description" content="栖凤阁论坛：全国信息发布与交流平台，覆盖行业资讯、供求信息与生活服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.qifengge-forum.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "栖凤阁论坛",
+  "alternateName": "栖凤阁论坛(全国信息)",
+  "url": "https://www.qifengge-forum.example/",
+  "description": "栖凤阁论坛是全国信息交流平台，提供行业资讯、供求信息、生活服务与经验分享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "栖凤阁论坛",
+    "url": "https://www.qifengge-forum.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qifengge-forum.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#12596b;
+  --primary-deep:#0b3d4a;
+  --accent:#e8683c;
+  --accent-soft:#fdece5;
+  --ink:#16232b;
+  --ink-soft:#4a5c66;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,89,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:1.6rem;}
+h3{font-size:1.15rem;}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--primary);color:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.18rem;color:var(--primary-deep);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--primary),#1d7d92);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.logo small{display:block;font-size:.68rem;font-weight:400;color:var(--ink-soft);letter-spacing:1px;}
+nav.mainnav{display:flex;align-items:center;gap:1.1rem;}
+nav.mainnav a{
+  font-size:.94rem;color:var(--ink-soft);padding:.35rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{color:var(--primary);border-color:var(--accent);}
+nav.mainnav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* hero */
+.hero{
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(29,125,146,.18),transparent 55%),
+    linear-gradient(150deg,#eaf3f6 0%,#f7fbfc 62%,#fdece5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:2.25rem;color:var(--primary-deep);margin-bottom:.5rem;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin-bottom:1.2rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:10px;font-size:.94rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .16s,background .2s,box-shadow .2s;
+  font-weight:600;
+}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px);color:#fff;}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#d2572c;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-deep);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--primary);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 38px rgba(11,61,74,.18);
+  border:5px solid #fff;background:#fff;
+}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.8rem;color:var(--ink-soft);background:#fff;}
+
+/* section base */
+section{padding:3rem 0;}
+.sec-head{max-width:760px;margin-bottom:1.6rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  background:var(--accent-soft);padding:.2rem .7rem;border-radius:99px;margin-bottom:.6rem;font-weight:700;
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.97rem;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(18,89,107,.05);
+  transition:transform .18s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6dd;}
+.card h3{color:var(--primary-deep);margin-bottom:.5rem;}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .8rem;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.14rem .55rem;border-radius:6px;
+  background:#eef5f7;color:var(--primary);margin:0 .35rem .35rem 0;border:1px solid #dbe9ee;
+}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f0f4,#d6e9ef);color:var(--primary);font-size:1.1rem;margin-bottom:.7rem;
+}
+
+/* filter / search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.93rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .85rem;border-radius:99px;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);}
+.filter-result{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* info list */
+.info-list{display:grid;gap:1rem;}
+.info-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .2s,border-color .2s;
+}
+.info-item:hover{box-shadow:var(--shadow);border-color:#bcd6dd;}
+.info-item.hide{display:none;}
+.info-item img{width:100%;height:100%;min-height:112px;object-fit:cover;}
+.info-body{padding:1rem 1.1rem 1rem 0;}
+.info-body h3{font-size:1.05rem;margin-bottom:.35rem;}
+.info-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .6rem;}
+.info-meta{font-size:.78rem;color:#7a8a93;display:flex;flex-wrap:wrap;gap:.9rem;}
+.no-result{padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;}
+
+/* interaction buttons */
+.interact{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem;}
+.ibtn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f2f7f9;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:8px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.ibtn:hover{border-color:var(--primary);color:var(--primary);}
+.ibtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.ibtn[aria-pressed="true"]{background:var(--accent-soft);border-color:#f3b9a3;color:#b8461c;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--primary-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5fafb;}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q span.plus{color:var(--accent);font-size:1.1rem;flex:0 0 auto;transition:transform .2s;}
+.faq-q[aria-expanded="true"] span.plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem;}
+.faq-a.open{display:block;}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:92px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:1rem;
+}
+.tl-date{color:var(--accent);font-weight:700;font-size:.86rem;}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;}
+
+/* comment */
+.comment-toggle{
+  background:none;border:0;color:var(--primary);font-size:.85rem;cursor:pointer;padding:.2rem 0;
+  text-decoration:underline;text-underline-offset:3px;
+}
+.comment-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.comment-box{display:none;margin-top:.7rem;border-left:3px solid var(--line);padding-left:.85rem;}
+.comment-box.open{display:block;}
+.comment-box p{font-size:.86rem;color:var(--ink-soft);margin:0 0 .5rem;}
+
+/* footer */
+footer{
+  background:var(--primary-deep);color:#cfe2e8;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+footer h3{color:#fff;font-size:1rem;}
+footer a{color:#cfe2e8;}
+footer a:hover{color:#ffb59a;}
+.foot-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr;gap:1.6rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.foot-grid li{margin-bottom:.4rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+
+/* floating */
+.to-top{
+  position:fixed;right:16px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(11,61,74,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16232b;color:#fff;padding:.62rem 1.1rem;border-radius:10px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:min(90vw,420px);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero h1{font-size:1.95rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0;
+    display:none;box-shadow:0 12px 24px rgba(11,61,74,.12);
+  }
+  nav.mainnav.open{display:flex;}
+  nav.mainnav a{padding:.8rem 1.2rem;border-bottom:1px solid var(--line);border-left:3px solid transparent;}
+  nav.mainnav a:hover{border-left-color:var(--accent);}
+  .nav-toggle{display:inline-block;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .info-item{grid-template-columns:1fr;}
+  .info-item img{height:170px;}
+  .info-body{padding:0 1rem 1rem;}
+  .hero{padding:2.2rem 0 1.8rem;}
+  .hero h1{font-size:1.68rem;}
+  section{padding:2.2rem 0;}
+  h2{font-size:1.36rem;}
+  .tl-item{grid-template-columns:1fr;gap:.2rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="栖凤阁论坛首页">
+      <span class="logo-mark" aria-hidden="true">栖</span>
+      <span>栖凤阁论坛<small>全国信息 · 一阁通达</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#overview">平台概览</a>
+      <a href="#channels">信息频道</a>
+      <a href="#explore">全国动态</a>
+      <a href="#guide">发布指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>栖凤阁论坛，让<em>全国信息</em>高效流转</h1>
+        <p class="lead">栖凤阁论坛是一个面向全国用户的信息交流平台。这里汇集行业资讯、供求线索、生活服务与经验分享，帮助个人与商户在同一个界面里快速定位有效信息，减少重复沟通成本。无论你在哪个城市，都能通过分类频道与关键词检索找到当下所需。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#explore">浏览全国信息</a>
+          <a class="btn btn-ghost" href="#guide">了解发布规则</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>36+</b><span>覆盖省级区域</span></div>
+          <div><b>24h</b><span>信息审核与展示</span></div>
+          <div><b>12类</b><span>垂直信息频道</span></div>
+          <div><b>4.8分</b><span>用户使用反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="栖凤阁论坛用户在全国信息平台查阅行业资讯与供求信息的场景" loading="eager">
+        <figcaption>栖凤阁论坛全国信息频道，每日汇总各地供求与行业动态。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台概览</span>
+        <h2>栖凤阁论坛：一个长期可用的全国信息社区</h2>
+        <p>信息平台的价值不在于条数多少，而在于线索是否真实、分类是否清晰、检索是否省力。栖凤阁论坛围绕这三点持续迭代，让全国信息从发布到触达的路径更短。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">讯</div>
+          <h3>分类清晰的频道体系</h3>
+          <p>栖凤阁论坛将全国信息划分为商贸供求、招聘用工、房产租赁、二手交易、生活服务、行业资讯等频道。每条信息发布时需选择地域与分类，检索时可按省份、城市与时间排序，降低翻阅成本。</p>
+          <span class="tag">全国信息</span><span class="tag">分类检索</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">审</div>
+          <h3>审核与信用并行</h3>
+          <p>平台采用人工复核与关键词规则结合的方式，对明显违规、重复刷屏与虚假联系方式进行拦截。长期活跃的发布者会获得信用标识，浏览者在查看全国信息时，可优先浏览信用较高的来源。</p>
+          <span class="tag">信息审核</span><span class="tag">发布信用</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">联</div>
+          <h3>跨区域的信息联动</h3>
+          <p>同一条全国信息可同时关联多个地域节点，方便有跨省业务需求的用户发现上下游机会。栖凤阁论坛还会对同一主题的信息做聚合展示，帮助用户看清某一行业近期的供需变化。</p>
+          <span class="tag">跨区域</span><span class="tag">供需线索</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">谈</div>
+          <h3>讨论区沉淀经验</h3>
+          <p>除信息发布外，栖凤阁论坛设有讨论区，用户可以围绕发布技巧、价格行情、合作注意事项展开交流。这些讨论内容会被整理成专题，供新用户快速了解全国信息的常见误区。</p>
+          <span class="tag">经验分享</span><span class="tag">讨论区</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">搜</div>
+          <h3>关键词与标签双通道</h3>
+          <p>平台支持关键词与标签两种检索方式。关键词适合有明确目标的查询，标签适合泛浏览式的信息发现。两者结合可以覆盖从精准查证到兴趣拓展的不同需求。</p>
+          <span class="tag">关键词搜索</span><span class="tag">标签筛选</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">保</div>
+          <h3>浏览与联系的安全提示</h3>
+          <p>栖凤阁论坛在所有信息详情页展示安全提示，提醒用户核验对方资质、避免提前支付大额费用。平台不会以任何名义要求用户提供账户密码，遇到可疑情况可通过页面入口反馈。</p>
+          <span class="tag">安全提示</span><span class="tag">举报反馈</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">信息频道</span>
+        <h2>栖凤阁论坛的全国信息频道分布</h2>
+        <p>不同频道的浏览节奏与表达习惯并不相同。栖凤阁论坛为每个频道设置了对应的字段提示，减少无效信息，让发布与查看都更顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>商贸供求</h3>
+          <p>适合服装、五金、建材、农产品等品类的采购与销售信息。发布时建议写明起订量、交货周期与结算方式，方便对方一次判断是否匹配。该频道在全国信息中更新频率较高。</p>
+        </article>
+        <article class="card">
+          <h3>招聘用工</h3>
+          <p>覆盖全职、兼职与短期用工需求。栖凤阁论坛要求招聘方注明工作地点、薪资区间与岗位职责，求职者可通过地域筛选快速缩小范围，减少无效沟通。</p>
+        </article>
+        <article class="card">
+          <h3>房产租赁</h3>
+          <p>包含房屋出租、商铺转让与办公选址信息。建议配合真实照片与周边配套描述，平台鼓励发布者补充租金支付方式，帮助用户判断是否符合预算。</p>
+        </article>
+        <article class="card">
+          <h3>二手交易</h3>
+          <p>设备、家具、数码与办公物资的流转信息。栖凤阁论坛提示发布者说明成色与使用时长，并在全国信息列表中标注是否支持验货，降低交易误解。</p>
+        </article>
+        <article class="card">
+          <h3>生活服务</h3>
+          <p>涵盖维修安装、搬家保洁、教育培训与本地便民服务。此类信息与地域强相关，平台在列表中优先展示同城结果，便于用户就近联系。</p>
+        </article>
+        <article class="card">
+          <h3>行业资讯</h3>
+          <p>汇总各行业近期动态、政策口径与市场观察。资讯类内容由编辑与热心用户共同维护，为全国信息提供背景参考，帮助读者理解价格与供需变化的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="explore">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">全国动态</span>
+        <h2>近期全国信息精选</h2>
+        <p>下面展示栖凤阁论坛近期的部分公开信息。可以使用关键词搜索或标签筛选，快速定位你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="infoSearch" placeholder="搜索全国信息，如：招聘、建材、租房、二手设备" aria-label="搜索全国信息" autocomplete="off">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="供求" aria-pressed="false">供求</button>
+        <button class="chip" data-tag="招聘" aria-pressed="false">招聘</button>
+        <button class="chip" data-tag="租赁" aria-pressed="false">租赁</button>
+        <button class="chip" data-tag="二手" aria-pressed="false">二手</button>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">共 6 条信息</p>
+
+      <div class="info-list" id="infoList">
+        <article class="info-item" data-tags="供求 建材">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=500&q=70" alt="华东地区建材批发信息配图，展示仓库中的建材货物" loading="lazy">
+          <div class="info-body">
+            <h3>华东建材批发渠道更新，支持跨省配送</h3>
+            <p>该条全国信息由长期发布者提供，涉及瓷砖、防水材料与轻钢龙骨等品类，可提供现货与定制两种供货方式。发布方说明支持样品确认，欢迎有工程采购需求的一方进一步沟通。</p>
+            <div class="info-meta"><span>频道：商贸供求</span><span>地域：华东</span><span>2026-12-02</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>128</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 2 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「青梧」：已联系，回复比较及时，样品申请流程清晰。</p>
+              <p>用户「山雨」：建议补充最小起订量的说明，方便小批量采购者判断。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-item" data-tags="招聘 用工">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=500&q=70" alt="招聘用工信息配图，展示团队在办公室交流的场景" loading="lazy">
+          <div class="info-body">
+            <h3>连锁零售企业多地招聘门店店员与仓储助理</h3>
+            <p>该招聘信息覆盖多个城市的门店与仓配岗位，提供基本薪资与绩效说明。栖凤阁论坛提示求职者关注工作时间与排班安排，并建议通过官方渠道核实岗位真实性。</p>
+            <div class="info-meta"><span>频道：招聘用工</span><span>地域：全国</span><span>2026-12-01</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>96</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 1 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「南枝」：岗位描述比较完整，面试地点信息明确，体验不错。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-item" data-tags="租赁 房产">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=500&q=70" alt="城市商铺租赁信息配图，展示临街商铺外观" loading="lazy">
+          <div class="info-body">
+            <h3>城市临街商铺与小型办公场地出租信息汇总</h3>
+            <p>本组全国信息包含多处临街商铺与小型办公场地，发布方列出面积区间、租金范围与可入驻时间。平台建议承租方实地查看交通、客流与物业费用后再作决定。</p>
+            <div class="info-meta"><span>频道：房产租赁</span><span>地域：华中</span><span>2026-11-30</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>74</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 3 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「柏舟」：面积和租金写得比较实在，比同类信息清楚。</p>
+              <p>用户「小满」：希望增加周边公交与停车情况的说明。</p>
+              <p>用户「听雪」：已经实地看过，照片与现场基本一致。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-item" data-tags="二手 设备">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=500&q=70" alt="二手工业设备交易信息配图，展示车间内的机器设备" loading="lazy">
+          <div class="info-body">
+            <h3>二手包装设备与仓储货架转让，支持现场验货</h3>
+            <p>转让方列出设备使用年限、维护记录与可拆卸运输方案，并明确支持现场验货。此类全国信息在栖凤阁论坛建议附带清晰照片与型号清单，方便采购方比对预算。</p>
+            <div class="info-meta"><span>频道：二手交易</span><span>地域：华南</span><span>2026-11-28</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>52</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 2 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「青野」：型号清单很详细，沟通效率高。</p>
+              <p>用户「白露」：建议补充设备拆装所需时间。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-item" data-tags="供求 生活服务">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=70" alt="生活服务类全国信息配图，展示工程师进行设备检修的场景" loading="lazy">
+          <div class="info-body">
+            <h3>家电清洗与小型机电维修服务覆盖同城及周边</h3>
+            <p>服务方公布可承接项目、收费方式与上门时段，并说明节假日安排。栖凤阁论坛提醒用户提前确认服务范围与售后条款，避免后续产生额外费用争议。</p>
+            <div class="info-meta"><span>频道：生活服务</span><span>地域：华北</span><span>2026-11-26</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>61</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 1 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「疏桐」：预约后按约定时间到达，报价与页面一致。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-item" data-tags="招聘 供求">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=500&q=70" alt="仓储物流类全国信息配图，展示仓库货架与作业通道" loading="lazy">
+          <div class="info-body">
+            <h3>区域仓配合作招募，长期寻求稳定货源与承运方</h3>
+            <p>发布方希望寻找区域内长期合作的供货商与运输承运方，说明了对周期稳定性和验收流程的要求。这条全国信息适合中小型商贸团队关注。</p>
+            <div class="info-meta"><span>频道：商贸供求</span><span>地域：西南</span><span>2026-11-24</span></div>
+            <div class="interact">
+              <button class="ibtn like-btn" aria-pressed="false">👍 有用 <b>45</b></button>
+              <button class="ibtn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="ibtn copy-btn" data-link="#explore">复制链接</button>
+              <button class="comment-toggle" aria-expanded="false">查看 2 条评论</button>
+            </div>
+            <div class="comment-box">
+              <p>用户「云汀」：对接流程规范，适合长期做。</p>
+              <p>用户「禾木」：希望公开更多结算周期信息。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult" hidden>没有找到匹配的全国信息，请更换关键词或选择其他标签。</div>
+
+      <h3 style="margin-top:2rem;">全国信息动态时间线</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12月02日</div>
+          <div>
+            <h3>华东与华南区域供求信息量持续上升</h3>
+            <p>栖凤阁论坛统计显示，建材与设备类全国信息在近期更新较密集，发布方普遍更愿意补充交付与验货说明，信息完整度有所提升。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月29日</div>
+          <div>
+            <h3>招聘频道加强岗位信息核验</h3>
+            <p>平台对招聘用工类信息增加了地点、薪资与职责三项必填校验，减少信息缺失导致的沟通成本，用户反馈检索命中率提高。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月25日</div>
+          <div>
+            <h3>棲凤阁论坛标签体系完成一轮整理</h3>
+            <p>标签体系完成一轮整理，重复标签合并为规范名称，用户通过标签筛选全国信息时结果更集中，浏览路径也更短。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11月21日</div>
+          <div>
+            <h3>安全提示模块覆盖全部信息详情页</h3>
+            <p>栖凤阁论坛在全部全国信息详情页统一展示安全提示与举报入口，页面停留时间与有效沟通率同步改善。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">发布指南</span>
+        <h2>如何在栖凤阁论坛发布高质量的全国信息</h2>
+        <p>一条清楚、诚实、字段完整的全国信息，往往比十条模糊的重复内容更有效。以下经验来自平台长期整理的用户反馈。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、标题写清核心要素</h3>
+          <p>标题建议包含品类、地域与关键条件，例如“华中地区办公家具批量供应，支持送货上门”。避免使用夸张词与连续符号，标题越清楚，被检索到的概率越高。</p>
+        </article>
+        <article class="card">
+          <h3>二、正文补充可核验信息</h3>
+          <p>正文中写明数量、价格区间、交付周期与联系方式的有效时段。若涉及设备或房产，附上照片与参数。栖凤阁论坛鼓励发布者说明已确认的事实，减少对方反复追问。</p>
+        </article>
+        <article class="card">
+          <h3>三、正确选择频道与标签</h3>
+          <p>频道决定信息的展示位置，标签决定被发现的路径。发布全国信息时，先选主频道，再补充一到三个准确标签。标签不宜堆砌，与内容无关的标签会被降低展示权重。</p>
+        </article>
+        <article class="card">
+          <h3>四、及时更新与关闭</h3>
+          <p>信息成交或失效后，建议发布者及时更新状态。平台会对长期未更新的全国信息进行折叠提醒，避免用户在过期内容上耗费时间。</p>
+        </article>
+        <article class="card">
+          <h3>五、遵守社区基本规则</h3>
+          <p>禁止发布虚假信息、侵权内容与诱导性链接。重复刷屏、跨频道复制同一内容会影响账号信用。遇到争议可通过页面反馈入口提交说明，平台会逐一核查。</p>
+        </article>
+        <article class="card">
+          <h3>六、善用讨论区交流</h3>
+          <p>发布前可在讨论区查看同类信息的常见问题，了解价格区间与行业惯例。经验交流能让全国信息的表达更贴近真实需求，也更易获得回应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于栖凤阁论坛全国信息的常见问题</h2>
+        <p>以下问题整理自用户咨询记录，点击问题展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">栖凤阁论坛的信息需要付费发布吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">基础发布功能免费开放。部分置顶与展示位属于可选服务，平台会明确标注费用与展示周期。全国信息的基础检索与浏览不收取费用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">发布后多久可以在全国信息列表中看到？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">正常情况下，提交后经过内容校验即可展示，一般不超过24小时。若信息涉及特殊行业资质说明，可能需要额外核实，平台会通过站内提示告知进展。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何提高我的全国信息被检索到的概率？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">重点是标题准确、字段完整与标签匹配。避免在正文堆砌关键词，也不要复制同一内容多次发布。完整的地域与时间信息有助于用户按条件筛选。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到可疑信息应该怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可点击信息页面的举报入口提交说明，并附上沟通记录要点。平台会在核实后处理。建议在未确认对方身份前，不要支付任何前置费用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">栖凤阁论坛的信息覆盖哪些地区？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">平台以全国信息为主，覆盖华东、华北、华南、华中、西南等区域节点，同时支持按城市进一步缩小范围。用户可在列表中切换地域条件查看结果。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">联系与投稿</span>
+        <h2>参与栖凤阁论坛的内容建设</h2>
+        <p>如果你有值得分享的行业观察，或希望反馈全国信息频道的使用体验，可以通过以下方式与我们联系。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>资讯投稿</h3>
+          <p>欢迎投递行业观察、市场记录与使用经验类稿件。稿件请注明信息来源与作者署名方式，编辑会在三个工作日内给出处理意见。</p>
+          <div class="interact">
+            <button class="ibtn" id="submitBtn">📮 打开投稿入口</button>
+            <button class="ibtn" id="shareBtn">🔗 分享本页</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>反馈与建议</h3>
+          <p>页面功能建议、信息纠错与违规反馈均可提交。为保证处理效率，请在反馈中写明具体页面位置与问题描述，便于快速定位。</p>
+          <div class="interact">
+            <button class="ibtn" id="reportBtn">⚠️ 我要反馈</button>
+            <button class="ibtn copy-btn" data-link="#contact">复制本页链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>栖凤阁论坛</h3>
+        <p style="font-size:.88rem;">栖凤阁论坛专注全国信息的发布与交流，提供清晰的频道分类、可靠的审核机制与便捷的检索体验，为个人与商户搭建长期可用的信息通道。</p>
+      </div>
+      <div>
+        <h3>主要频道</h3>
+        <ul>
+          <li><a href="#channels">商贸供求</a></li>
+          <li><a href="#channels">招聘用工</a></li>
+          <li><a href="#channels">房产租赁</a></li>
+          <li><a href="#channels">二手交易</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#explore">全国动态</a></li>
+          <li><a href="#guide">发布指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务提示</h3>
+        <ul>
+          <li>信息核验：提交后24小时内展示</li>
+          <li>安全提醒：勿提前支付大额费用</li>
+          <li>反馈渠道：页面底部提交入口</li>
+          <li>更新时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 栖凤阁论坛 · 全国信息交流平台</span>
+      <span>信息仅供参考，请在交易前自行核实</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('infoSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.info-item'));
+  var resultText = document.getElementById('filterResult');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var tagMatch = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var kwMatch = kw === '' || text.indexOf(kw) > -1;
+      var show = tagMatch && kwMatch;
+      item.classList.toggle('hide', !show);
+      if(show){ visible++; }
+    });
+    resultText.textContent = '共 ' + visible + ' 条信息';
+    noResult.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        b.textContent = num - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        b.textContent = num + 1;
+        showToast('已标记为有用');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position='fixed';
+        ta.style.left='-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      copyText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.parentElement.parentElement.querySelector('.comment-box');
+      if(!box) return;
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        btn.textContent = btn.textContent.replace('查看', '收起');
+      }else{
+        btn.textContent = btn.textContent.replace('收起', '查看');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 投稿 / 反馈 / 分享 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已准备，请在下方联系渠道提交稿件');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈入口已打开，请描述具体问题与页面位置');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname;
+    if(navigator.share){
+      navigator.share({title:'栖凤阁论坛(全国信息)', url:url}).catch(function(){
+        showToast('分享已取消');
+      });
+    }else{
+      copyText(url).then(function(){ showToast('分享链接已复制'); })
+        .catch(function(){ showToast('请复制地址栏链接进行分享'); });
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
